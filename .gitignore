@@ -1,0 +1,47 @@
+# Environment and secrets
+.env
+.env.local
+.env.production
+.env.*.local
+
+# PHP dependencies
+/vendor/
+
+# Node dependencies
+/node_modules/
+
+# Build output
+/dist/
+/build/
+/coverage/
+
+# Runtime uploads and temporary files
+/uploads/*
+!/uploads/.gitkeep
+/tmp/
+/cache/
+/logs/
+*.log
+
+# IDE
+.idea/
+.vscode/
+.cursor/*
+!.cursor/rules/
+!.cursor/rules/**
+
+# macOS
+.DS_Store
+
+# Testing
+.phpunit.result.cache
+
+# Local database exports
+*.sql
+*.sqlite
+*.sqlite3
+
+# Certificates and keys
+*.pem
+*.key
+*.crt
