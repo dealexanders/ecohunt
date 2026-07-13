@@ -1,0 +1,2 @@
+-- EcoHunt database schema placeholder.
+-- Tables will be added as MVP workflows are implemented.
