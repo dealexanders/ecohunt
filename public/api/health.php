@@ -1,0 +1,13 @@
+<?php
+
+declare(strict_types=1);
+
+require_once dirname(__DIR__) . '/_bootstrap.php';
+
+requireMethod('GET');
+
+jsonResponse([
+    'ok' => true,
+    'service' => 'ecohunt',
+    'timestamp' => date(DATE_ATOM),
+]);
